@@ -1,0 +1,35 @@
+@media (max-width: 760px) {
+  .mp-hero {
+    min-height: calc(100vh - 68px);
+    min-height: calc(100svh - 68px);
+    overflow: hidden;
+  }
+
+  .mp-hero-copy {
+    position: relative;
+    z-index: 1;
+    padding: 5.5rem 0 4rem;
+  }
+
+  .mp-hero-portrait {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    height: auto;
+    pointer-events: none;
+    -webkit-mask-image: radial-gradient(ellipse at 54% 46%, #000 34%, rgba(0, 0, 0, .94) 54%, rgba(0, 0, 0, .58) 76%, transparent 100%);
+    mask-image: radial-gradient(ellipse at 54% 46%, #000 34%, rgba(0, 0, 0, .94) 54%, rgba(0, 0, 0, .58) 76%, transparent 100%);
+  }
+
+  .mp-hero-portrait img {
+    object-position: center 20%;
+    filter: saturate(.62) contrast(1.04) brightness(.78);
+  }
+
+  .mp-hero-portrait:after {
+    background:
+      linear-gradient(0deg, var(--mp-ink), transparent 25%, transparent 72%, var(--mp-ink)),
+      linear-gradient(90deg, var(--mp-ink), transparent 23%, transparent 77%, var(--mp-ink)),
+      radial-gradient(ellipse at 54% 46%, transparent 32%, rgba(18, 17, 16, .18) 60%, rgba(18, 17, 16, .72) 84%, var(--mp-ink));
+  }
+}

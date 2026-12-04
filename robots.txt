@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammedalhdad673-sketch.github.io/jala_portfolio/sitemap.xml

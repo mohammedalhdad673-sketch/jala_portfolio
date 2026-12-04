@@ -1,0 +1,21 @@
+.mp-ig-feed{position:relative;min-width:0;direction:ltr}
+.mp-beyond-grid{display:block}
+.mp-ig-intro{max-width:48rem}
+.mp-ig-intro h2{direction:ltr}
+.mp-beyond-grid .mp-ig-feed{margin-top:3rem}
+.mp-ig-track{display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:1rem;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.75rem .75rem 1.25rem 0;scrollbar-color:#806145 transparent;scrollbar-width:thin}
+.mp-ig-post{min-width:0;scroll-snap-align:start;background:#fff;box-shadow:.55rem .55rem 0 #c6c0b7;color:#171513}
+.mp-ig-post-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem .85rem;font:.65rem var(--mp-display)}
+.mp-ig-post-head span:first-child{font-weight:600}
+.mp-ig-post-head span:last-child{font:.48rem var(--mp-mono);letter-spacing:.09em;color:#756c63}
+.mp-ig-post .instagram-media{width:100%!important;min-width:0!important;max-width:100%!important;margin:0!important}
+.mp-ig-post iframe{width:100%!important;min-width:0!important}
+.mp-ig-open{display:block;padding:.75rem .85rem;border-top:1px solid #eee9e2;color:#533d2c!important;font:.52rem var(--mp-mono);letter-spacing:.08em}
+.mp-ig-controls{display:flex;justify-content:flex-end;gap:.55rem;margin:.75rem .75rem 0}
+.mp-ig-controls button{width:2.6rem;height:2.6rem;border:1px solid #85796c;border-radius:50%;background:transparent;color:#171513;font-size:1.1rem;cursor:pointer;touch-action:manipulation}
+.mp-ig-controls button:hover{background:#171513;color:#fff}
+.mp-ig-note{font:400 .72rem/1.8 var(--mp-ar);color:#6a635c;margin:1.5rem 0 0;max-width:38rem}
+.image-load-fallback{display:grid;min-height:8rem;place-items:center;background:#e4dfd6;color:#625b53;font:.52rem var(--mp-mono);letter-spacing:.1em}
+@media(min-width:1000px){.mp-ig-track{grid-auto-columns:calc((100% - 2rem)/3)}}
+@media(max-width:760px){.mp-ig-feed{margin-top:3rem}.mp-ig-track{grid-auto-columns:min(82vw,21rem);gap:.8rem}.mp-ig-controls button{width:3rem;height:3rem}}
+@media(prefers-reduced-motion:reduce){.mp-ig-track{scroll-behavior:auto}}
